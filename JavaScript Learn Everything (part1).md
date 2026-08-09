@@ -121,11 +121,11 @@
 | Term                  | Meaning                                                            | Examples                                                  |
 | --------------------- | ------------------------------------------------------------------ | --------------------------------------------------------- |
 | **Keyword**           | A special reserved word in JS that has a specific meaning/function | `if`, `else`, `for`, `let`, `const`, `function`, `return` |
-| **Word / Identifier** | Any name you make up for variables, functions, etc.                | `name`, `score`, `myFunction`, `harsh`                    |
+| **Word / Identifier** | Any name you make up for variables, functions, etc.                | `name`, `score`, `myFunction`, `Mohammad Abdul`           |
 
 ```js
 // "let" is a keyword — it creates a variable
-let name = 'Harsh'
+let name = 'Mohammad Abdul'
 
 // "name" is just a word/identifier you made up
 ```
@@ -172,8 +172,8 @@ let score = 99 // ❌ Error: score already declared
 const PI = 3.14
 PI = 3.15 // ❌ Error: Assignment to constant variable
 
-const person = { name: 'Harsh' }
-person.name = 'Sharma' // ✅ Allowed — modifying property, not re-assigning
+const person = { name: 'Mohammad Abdul' }
+person.name = 'Hamid' // ✅ Allowed — modifying property, not re-assigning
 person = {} // ❌ Error — re-assigning the variable
 ```
 
@@ -206,7 +206,7 @@ let b = 10 // Declaration + Initialization (first value given)
 #### Global Scope
 
 ```js
-let name = 'Harsh' // Accessible everywhere in the file
+let name = 'Mohammad Abdul' // Accessible everywhere in the file
 ```
 
 #### Block Scope
@@ -355,8 +355,8 @@ Data Types
 #### String
 
 ```js
-let name1 = 'Harsh' // Single quotes
-let name2 = 'Harsh' // Double quotes
+let name1 = 'Mohammad Abdul' // Single quotes
+let name2 = 'Mohammad Abdul' // Double quotes
 let name3 = `Hello ${name1}` // Template literal (backtick) — allows expressions
 ```
 
@@ -437,11 +437,11 @@ console.log(arr1) // [1, 2] — arr1 is also changed!
 #### Object
 
 ```js
-const obj1 = { name: 'Harsh' }
+const obj1 = { name: 'Mohammad Abdul' }
 const obj2 = obj1 // NOT a copy
 
-obj2.name = 'Sharma'
-console.log(obj1.name) // "Sharma" — both changed!
+obj2.name = 'Hamid'
+console.log(obj1.name) // "Hamid" — both changed!
 ```
 
 #### Function
@@ -1014,8 +1014,8 @@ function greet(name) {
   console.log(`Hello, ${name}!`)
 }
 
-greet('Harsh') // Hello, Harsh!
-greet('Sharma') // Hello, Sharma!
+greet('Mohammad Abdul') // Hello, Mohammad Abdul!
+greet('Hamid') // Hello, Hamid!
 ```
 
 ---
@@ -1029,7 +1029,7 @@ const greet = function (name) {
   console.log(`Hello, ${name}!`)
 }
 
-greet('Harsh') // Hello, Harsh!
+greet('Mohammad Abdul') // Hello, Mohammad Abdul!
 ```
 
 ---
@@ -1089,7 +1089,7 @@ function greet(name = 'Guest') {
 }
 
 greet() // Hello, Guest!
-greet('Harsh') // Hello, Harsh!
+greet('Mohammad Abdul') // Hello, Mohammad Abdul!
 ```
 
 #### Rest Parameters (`...`)
@@ -1316,7 +1316,7 @@ increment() // 4  (original still continuing)
 // With parameters:
 ;(function (name) {
   console.log(`Hello, ${name}!`)
-})('Harsh')
+})('Mohammad Abdul')
 ```
 
 **Use case:** Create **private scope** — variables inside the IIFE are not accessible from outside.
@@ -1373,7 +1373,7 @@ const fruits = ['apple', 'banana', 'mango']
 //               index 0   index 1   index 2
 ```
 
-> Arrays in JS can hold **mixed types**: `[1, "hello", true, null, {name: "Harsh"}]`
+> Arrays in JS can hold **mixed types**: `[1, "hello", true, null, {name: "Mohammad Abdul"}]`
 
 ---
 
@@ -1448,7 +1448,6 @@ const arr = [1, 2, 3, 4, 5]
 
 arr.slice(1, 3) // [2, 3] — original unchanged
 arr.slice(2) // [3, 4, 5]
-
 ;[1, 2].concat([3, 4]) // [1, 2, 3, 4]
 ```
 
@@ -1517,11 +1516,11 @@ Final: 15
 
 ```js
 const users = [
-  { id: 1, name: 'Harsh' },
-  { id: 2, name: 'Sharma' },
+  { id: 1, name: 'Mohammad Abdul' },
+  { id: 2, name: 'Hamid' },
 ]
 const user = users.find((u) => u.id === 1)
-// user = {id: 1, name: "Harsh"} — first match only
+// user = {id: 1, name: "Mohammad Abdul"} — first match only
 ```
 
 #### `some` — Returns true if ANY element passes the test
@@ -1606,7 +1605,7 @@ An **object** stores data about a **single entity** as key-value pairs.
 
 ```js
 const person = {
-  name: 'Harsh', // string value
+  name: 'Mohammad Abdul', // string value
   age: 26, // number value
   isStudent: false, // boolean value
   hobbies: ['coding', 'reading'], // array value
@@ -1617,14 +1616,14 @@ const person = {
 #### Dot Notation (most common)
 
 ```js
-person.name // "Harsh"
+person.name // "Mohammad Abdul"
 person.age // 26
 ```
 
 #### Bracket Notation (use when key has special characters or is dynamic)
 
 ```js
-person['name'] // "Harsh"
+person['name'] // "Mohammad Abdul"
 
 // Use bracket notation for:
 // 1. Keys with hyphens or spaces:
@@ -1639,7 +1638,7 @@ person[key] // 26 — uses the VALUE of key, not the word "key"
 #### Add & Modify Properties
 
 ```js
-person.email = 'harsh@email.com' // add new property
+person.email = 'Mohammad Abdul@email.com' // add new property
 person.age = 27 // modify existing property
 delete person.hobbies // remove property
 ```
@@ -1650,7 +1649,7 @@ delete person.hobbies // remove property
 
 ```js
 const user = {
-  name: 'Harsh',
+  name: 'Mohammad Abdul',
   address: {
     city: 'Bhopal',
     location: {
@@ -1670,15 +1669,15 @@ user.address.location.lat // 23.2
 ### 11.3 Object Destructuring
 
 ```js
-const person = { name: 'Harsh', age: 26, city: 'Bhopal' }
+const person = { name: 'Mohammad Abdul', age: 26, city: 'Bhopal' }
 
 // Extract into variables:
 const { name, age } = person
-// name = "Harsh", age = 26
+// name = "Mohammad Abdul", age = 26
 
 // Rename while destructuring:
 const { name: fullName } = person
-// fullName = "Harsh"
+// fullName = "Mohammad Abdul"
 
 // Default value:
 const { salary = 50000 } = person
@@ -1698,12 +1697,12 @@ const {
 #### `for...in` Loop
 
 ```js
-const obj = { name: 'Harsh', age: 26, city: 'Bhopal' }
+const obj = { name: 'Mohammad Abdul', age: 26, city: 'Bhopal' }
 
 for (let key in obj) {
   console.log(key, obj[key]) // must use bracket notation for dynamic key
 }
-// name Harsh
+// name Mohammad Abdul
 // age 26
 // city Bhopal
 ```
@@ -1717,14 +1716,14 @@ Object.keys(obj) // ["name", "age", "city"]
 #### `Object.values()` — Array of values
 
 ```js
-Object.values(obj) // ["Harsh", 26, "Bhopal"]
+Object.values(obj) // ["Mohammad Abdul", 26, "Bhopal"]
 ```
 
 #### `Object.entries()` — Array of [key, value] pairs
 
 ```js
 Object.entries(obj)
-// [["name", "Harsh"], ["age", 26], ["city", "Bhopal"]]
+// [["name", "Mohammad Abdul"], ["age", 26], ["city", "Bhopal"]]
 
 // Loop with entries:
 Object.entries(obj).forEach(([key, value]) => {
@@ -1739,18 +1738,18 @@ Object.entries(obj).forEach(([key, value]) => {
 #### Shallow Copy (spread) — Works for flat objects
 
 ```js
-const obj1 = { name: 'Harsh', age: 26 }
+const obj1 = { name: 'Mohammad Abdul', age: 26 }
 const obj2 = { ...obj1 } // spread operator
 const obj3 = Object.assign({}, obj1) // alternative
 
-obj2.name = 'Sharma'
-console.log(obj1.name) // "Harsh" — not affected ✅
+obj2.name = 'Hamid'
+console.log(obj1.name) // "Mohammad Abdul" — not affected ✅
 ```
 
 #### Shallow Copy Limitation — Nested objects still share reference!
 
 ```js
-const obj1 = { name: 'Harsh', scores: { math: 90 } }
+const obj1 = { name: 'Mohammad Abdul', scores: { math: 90 } }
 const obj2 = { ...obj1 }
 
 obj2.scores.math = 50
@@ -1761,7 +1760,7 @@ console.log(obj1.scores.math) // 50 — AFFECTED! ❌
 #### Deep Clone — For nested objects
 
 ```js
-const obj1 = { name: 'Harsh', scores: { math: 90 } }
+const obj1 = { name: 'Mohammad Abdul', scores: { math: 90 } }
 const obj2 = JSON.parse(JSON.stringify(obj1))
 
 obj2.scores.math = 50
@@ -1777,7 +1776,7 @@ console.log(obj1.scores.math) // 90 — NOT affected ✅
 Safely access deeply nested properties that might not exist.
 
 ```js
-const user = { profile: { name: 'Harsh' } }
+const user = { profile: { name: 'Mohammad Abdul' } }
 
 // Without optional chaining — throws error if address is undefined:
 user.address.city // ❌ TypeError: Cannot read properties of undefined
@@ -1796,11 +1795,11 @@ Dynamically set property names using variables:
 const role = 'admin'
 
 const user = {
-  name: 'Harsh',
+  name: 'Mohammad Abdul',
   [role]: true, // computed property — key is the VALUE of role
 }
 
-// user = { name: "Harsh", admin: true }
+// user = { name: "Mohammad Abdul", admin: true }
 ```
 
 ---
@@ -1840,8 +1839,8 @@ The TDZ is the period between when a `let`/`const` variable's declaration is hoi
 `const` prevents the **binding** (the variable itself) from being re-assigned. But the object it points to can still be mutated because you're not changing what the variable points to — you're changing what's inside it.
 
 ```js
-const obj = { name: 'Harsh' }
-obj.name = 'Sharma' // ✅ mutating the object — allowed
+const obj = { name: 'Mohammad Abdul' }
+obj.name = 'Hamid' // ✅ mutating the object — allowed
 obj = {} // ❌ re-assigning the variable — not allowed
 ```
 

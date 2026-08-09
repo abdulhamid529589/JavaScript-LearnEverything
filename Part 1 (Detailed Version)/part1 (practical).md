@@ -74,7 +74,7 @@ JavaScript was originally called **Mocha**, then **LiveScript**, finally **JavaS
 console.log('Hello') // string
 console.log(42) // number
 console.log([1, 2, 3]) // array
-console.log({ name: 'Harsh' }) // object
+console.log({ name: 'Mohammad Abdul' }) // object
 ```
 
 ---
@@ -98,7 +98,7 @@ throw  async  await  true  false  null  undefined
 // ✅ Identifiers — names you create
 let score = 100;
 let isLoggedIn = true;
-let userName = "Harsh";
+let userName = "Mohammad Abdul";
 ```
 
 ### Identifier Naming Rules & Conventions
@@ -107,8 +107,8 @@ let userName = "Harsh";
 
 ```js
 // ✅ Valid identifiers
-let name = 'Harsh' // lowercase
-let firstName = 'Harsh' // camelCase — JS standard for variables/functions
+let name = 'Mohammad Abdul' // lowercase
+let firstName = 'Mohammad Abdul' // camelCase — JS standard for variables/functions
 let _private = 'data' // underscore prefix (convention: private)
 let $el = document.querySelector // $ prefix (convention: jQuery-style)
 let item1 = 'apple' // number at end OK
@@ -143,8 +143,8 @@ if (true) {
 console.log(leaked) // "I escaped!" — should be error, isn't
 
 // FLAW 2: Silent re-declaration
-var user = 'Harsh'
-var user = 'Sharma' // no error — data silently overwritten!
+var user = 'Mohammad Abdul'
+var user = 'Hamid' // no error — data silently overwritten!
 
 // FLAW 3: Attaches to window
 var g = 'polluter'
@@ -195,8 +195,8 @@ const PI = 3.14159
 // PI = 3; // ❌ TypeError
 
 // Objects — reference fixed, contents can change
-const user = { name: 'Harsh' }
-user.name = 'Sharma' // ✅ modifying property
+const user = { name: 'Mohammad Abdul' }
+user.name = 'Hamid' // ✅ modifying property
 user.age = 26 // ✅ adding property
 // user = {};          // ❌ TypeError — can't reassign variable
 
@@ -405,7 +405,7 @@ Reference — stored by REFERENCE — shared memory
 > **💡 Description:** Three quoting options exist. Single and double quotes are identical. Template literals (backtick) are most powerful — they support embedding variables/expressions with `${}` and multi-line strings without escape characters.
 
 ```js
-let name = 'Harsh'
+let name = 'Mohammad Abdul'
 let age = 26
 
 // ── NOTE ──────────────────────────────────────────
@@ -502,7 +502,7 @@ console.log(Boolean([])) // true  ← empty array is TRUTHY
 // ─────────────────────────────────────────────────
 
 let currentUser = null // no one logged in yet
-currentUser = { id: 1, name: 'Harsh' } // user logged in
+currentUser = { id: 1, name: 'Mohammad Abdul' } // user logged in
 currentUser = null // user logged out
 
 console.log(typeof null) // "object" ← historical bug — null is NOT an object!
@@ -524,7 +524,7 @@ console.log(null === null) // true ✅ correct way to check
 // ─────────────────────────────────────────────────
 
 let x // undefined
-const obj = { name: 'Harsh' }
+const obj = { name: 'Mohammad Abdul' }
 console.log(obj.age) // undefined — property doesn't exist
 console.log(typeof undefined) // "undefined"
 
@@ -1095,11 +1095,11 @@ for (let char of 'Hello') {
 }
 
 // for...in — KEYS of plain object
-let user = { name: 'Harsh', age: 26, city: 'Bhopal' }
+let user = { name: 'Mohammad Abdul', age: 26, city: 'Bhopal' }
 for (let key in user) {
   console.log(`${key}: ${user[key]}`)
 }
-// name: Harsh, age: 26, city: Bhopal
+// name: Mohammad Abdul, age: 26, city: Bhopal
 ```
 
 ---
@@ -1133,8 +1133,8 @@ function greet(name = 'Guest', greeting = 'Hello') {
   return `${greeting}, ${name}!`
 }
 greet() // "Hello, Guest!"
-greet('Harsh') // "Hello, Harsh!"
-greet('Harsh', 'Hi') // "Hi, Harsh!"
+greet('Mohammad Abdul') // "Hello, Mohammad Abdul!"
+greet('Mohammad Abdul', 'Hi') // "Hi, Mohammad Abdul!"
 ```
 
 ### Function Expression
@@ -1183,11 +1183,11 @@ nums.reduce((a, b) => a + b, 0) // 15
 // Arrow: no own 'this' — uses outer this
 // Regular: has its own 'this' — use for object methods
 const obj = {
-  name: 'Harsh',
+  name: 'Mohammad Abdul',
   arrowMethod: () => `Hi ${this.name}`, // ❌ this.name = undefined
   regularMethod() {
     return `Hi ${this.name}`
-  }, // ✅ this.name = "Harsh"
+  }, // ✅ this.name = "Mohammad Abdul"
 }
 ```
 
@@ -1365,7 +1365,7 @@ function logMessage(msg) {
 // With parameters
 ;((name, year) => {
   console.log(`Hello ${name}, welcome to ${year}!`)
-})('Harsh', 2024)
+})('Mohammad Abdul', 2024)
 
 // Module pattern — private state
 const counter = (function () {
@@ -1522,7 +1522,7 @@ users.sort((a, b) => a.age - b.age) // by age ascending
 ;[1, [2, [3, [4]]]].flat(Infinity) // [1,2,3,4]     — all levels
 
 // join — array to string
-;['H', 'a', 'r', 's', 'h'].join('') // "Harsh"
+;['H', 'a', 'r', 's', 'h'].join('') // "Mohammad Abdul"
 ;[1, 2, 3].join(', ') // "1, 2, 3"
 ;[1, 2, 3].join('-') // "1-2-3"
 ```
@@ -1565,7 +1565,7 @@ Math.max(...arr1) // 3 — spread as args
 
 ```js
 const user = {
-  name: 'Harsh',
+  name: 'Mohammad Abdul',
   age: 26,
   isAdmin: true,
   address: { city: 'Bhopal', country: 'India' }, // nested object
@@ -1576,18 +1576,18 @@ const user = {
 }
 
 // Shorthand: when key name === variable name
-let name = 'Harsh',
+let name = 'Mohammad Abdul',
   age = 26
-const person = { name, age } // { name: "Harsh", age: 26 }
+const person = { name, age } // { name: "Mohammad Abdul", age: 26 }
 
 // Dot notation
-console.log(user.name) // "Harsh"
+console.log(user.name) // "Mohammad Abdul"
 console.log(user.address.city) // "Bhopal" (nested)
-console.log(user.greet()) // "Hi, I'm Harsh"
+console.log(user.greet()) // "Hi, I'm Mohammad Abdul"
 
 // Bracket notation — dynamic access
 let prop = 'name'
-console.log(user[prop]) // "Harsh" — dynamic key
+console.log(user[prop]) // "Mohammad Abdul" — dynamic key
 console.log(user['first-name']) // keys with special chars
 
 // Add, update, delete
@@ -1634,12 +1634,12 @@ const phone = user?.contact?.phone ?? 'No phone'
 ### Object Methods
 
 ```js
-const user = { name: 'Harsh', age: 26, city: 'Bhopal' }
+const user = { name: 'Mohammad Abdul', age: 26, city: 'Bhopal' }
 
 // Static Object methods
 Object.keys(user) // ["name","age","city"]  — array of keys
-Object.values(user) // ["Harsh",26,"Bhopal"]  — array of values
-Object.entries(user) // [["name","Harsh"],["age",26],["city","Bhopal"]]
+Object.values(user) // ["Mohammad Abdul",26,"Bhopal"]  — array of values
+Object.entries(user) // [["name","Mohammad Abdul"],["age",26],["city","Bhopal"]]
 
 // Iterate with Object.entries
 Object.entries(user).forEach(([key, value]) => {
@@ -1658,14 +1658,14 @@ CONFIG.debug = true // silently fails — debug still false
 ### Destructuring & Spread
 
 ```js
-const user = { name: 'Harsh', age: 26, city: 'Bhopal', country: 'India' }
+const user = { name: 'Mohammad Abdul', age: 26, city: 'Bhopal', country: 'India' }
 
 // Basic — extract by KEY name
 const { name, age } = user
 
 // Rename: { originalKey: newName }
 const { name: firstName } = user
-console.log(firstName) // "Harsh"
+console.log(firstName) // "Mohammad Abdul"
 
 // Default values
 const { phone = 'N/A' } = user
@@ -1673,13 +1673,13 @@ console.log(phone) // "N/A" — not in user, uses default
 
 // Rest — grab remaining
 const { city, ...others } = user
-console.log(others) // { name:"Harsh", age:26, country:"India" }
+console.log(others) // { name:"Mohammad Abdul", age:26, country:"India" }
 
 // Function parameter destructuring (extremely common in React)
 function displayUser({ name, age, city = 'Unknown' }) {
   return `${name}, ${age}, ${city}`
 }
-displayUser(user) // "Harsh, 26, Bhopal"
+displayUser(user) // "Mohammad Abdul, 26, Bhopal"
 
 // Object spread — copy and merge
 const copy = { ...user } // shallow copy
@@ -1692,11 +1692,11 @@ const updated = { ...user, age: 27 } // create updated version
 > **📝 Note:** Spread creates SHALLOW copies — top-level properties are independent, but nested objects/arrays still share references. For fully independent copies of nested data, use JSON or `structuredClone`.
 
 ```js
-const orig = { name: 'Harsh', prefs: { theme: 'dark' } }
+const orig = { name: 'Mohammad Abdul', prefs: { theme: 'dark' } }
 
 // Shallow — nested still shared
 const shallow = { ...orig }
-shallow.name = 'Sharma' // ✅ top-level independent
+shallow.name = 'Hamid' // ✅ top-level independent
 shallow.prefs.theme = 'light' // ❌ changes original too!
 console.log(orig.prefs.theme) // "light" — affected!
 
@@ -1921,10 +1921,10 @@ repeat(3, (i) => console.log(`Step ${i}`))
 
 ```js
 const obj = {
-  name: 'Harsh',
+  name: 'Mohammad Abdul',
   regular() {
     return this.name
-  }, // ✅ "Harsh"
+  }, // ✅ "Mohammad Abdul"
   arrow: () => this.name, // ❌ undefined
 }
 ```
@@ -2094,7 +2094,6 @@ let arr1 = [1, 2, 3]
 let arr2 = arr1
 arr2.push(4)
 console.log(arr1) // [1,2,3,4] — shared! ❌
-
 ;[1, 2, 3] === [1, 2, 3] // false — different objects in memory
 ```
 
@@ -2259,7 +2258,7 @@ function gradeReport(name, score) {
   return `${name}: ${score}/100 → Grade ${grade} (${remark})`
 }
 
-console.log(gradeReport('Harsh', 92)) // "Harsh: 92/100 → Grade A (Excellent!)"
+console.log(gradeReport('Mohammad Abdul', 92)) // "Mohammad Abdul: 92/100 → Grade A (Excellent!)"
 console.log(gradeReport('Priya', 38)) // "Priya: 38/100 → Grade F (Failed)"
 console.log(gradeReport('', 80)) // "Error: valid name required"
 ```
@@ -2451,7 +2450,7 @@ function analyzeScores(students) {
 }
 
 const data = [
-  { name: 'Harsh', score: 92 },
+  { name: 'Mohammad Abdul', score: 92 },
   { name: 'Priya', score: 38 },
   { name: 'Rahul', score: 76 },
   { name: 'Dev', score: 55 },
@@ -2572,13 +2571,13 @@ function groupBy(array, key) {
 }
 
 const people = [
-  { name: 'Harsh', city: 'Bhopal' },
+  { name: 'Mohammad Abdul', city: 'Bhopal' },
   { name: 'Rahul', city: 'Delhi' },
   { name: 'Priya', city: 'Bhopal' },
 ]
 
 console.log(groupBy(people, 'city'))
-// { Bhopal:[{Harsh},{Priya}], Delhi:[{Rahul}] }
+// { Bhopal:[{Mohammad Abdul},{Priya}], Delhi:[{Rahul}] }
 
 // Group by function
 console.log(groupBy([1, 2, 3, 4, 5, 6], (n) => (n % 2 === 0 ? 'even' : 'odd')))
@@ -2637,13 +2636,13 @@ function StudentManager() {
 }
 
 const mgr = StudentManager()
-mgr.addStudent('Harsh', 1)
+mgr.addStudent('Mohammad Abdul', 1)
 mgr.addStudent('Priya', 2)
 mgr.addGrade(1, 'Math', 92)
 mgr.addGrade(1, 'Science', 85)
 mgr.addGrade(2, 'Math', 78)
 console.log(mgr.getReport(1))
-// { name:"Harsh", id:1, grades:{Math:92,Science:85}, average:88.5, status:"Pass" }
+// { name:"Mohammad Abdul", id:1, grades:{Math:92,Science:85}, average:88.5, status:"Pass" }
 console.log(mgr.getTopStudents())
 ```
 

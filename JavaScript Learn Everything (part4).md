@@ -303,21 +303,21 @@ class User {
 // Usage
 const Sheriyans = new YouTubeChannel()
 
-const user1 = new User('Harsh')
+const user1 = new User('Mohammad Abdul')
 const user2 = new User('Amit')
 
 Sheriyans.subscribe(user1)
-// Output: "Harsh, you have subscribed to the channel."
+// Output: "Mohammad Abdul, you have subscribed to the channel."
 
 Sheriyans.subscribe(user2)
 // Output: "Amit, you have subscribed to the channel."
 
 Sheriyans.notify('New video is live on the channel!')
-// Output: "Harsh: New video is live on the channel!"
+// Output: "Mohammad Abdul: New video is live on the channel!"
 // Output: "Amit: New video is live on the channel!"
 
 Sheriyans.unsubscribe(user1)
-// Output: "Harsh, you have unsubscribed."
+// Output: "Mohammad Abdul, you have unsubscribed."
 ```
 
 #### How it works internally

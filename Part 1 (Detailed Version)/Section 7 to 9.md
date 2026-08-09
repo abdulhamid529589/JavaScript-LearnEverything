@@ -52,7 +52,7 @@ let single   = 'single quotes';
 let double   = "double quotes";
 let template = \`template literal — the modern standard\`;
 
-let name = "Harsh";
+let name = "Mohammad Abdul";
 let age  = 26;
 
 // String interpolation — embed anything with ${}
@@ -156,7 +156,7 @@ let searchResult = null // no search performed yet
 let selectedItem = null // nothing selected yet
 
 // 2. Give it a real value when ready
-currentUser = { id: 1, name: 'Harsh' }
+currentUser = { id: 1, name: 'Mohammad Abdul' }
 
 // 3. Explicitly clear it
 currentUser = null // user logged out
@@ -191,7 +191,7 @@ function doSomething() {
 console.log(doSomething()) // undefined
 
 // 4. Non-existent object property
-const obj = { name: 'Harsh' }
+const obj = { name: 'Mohammad Abdul' }
 console.log(obj.age) // undefined — property doesn't exist
 
 // 5. Non-existent array index
@@ -269,10 +269,10 @@ arr2.push(4) // modifies the shared array
 console.log(arr1) // [1, 2, 3, 4] ← ALSO changed! ❌ (trap!)
 console.log(arr2) // [1, 2, 3, 4]
 
-let obj1 = { name: 'Harsh' }
+let obj1 = { name: 'Mohammad Abdul' }
 let obj2 = obj1 // same object in memory
-obj2.name = 'Sharma'
-console.log(obj1.name) // "Sharma" ← changed! ❌
+obj2.name = 'Hamid'
+console.log(obj1.name) // "Hamid" ← changed! ❌
 
 // ══ CORRECT WAYS TO COPY ══════════════════════════════════════
 // Shallow copy (for non-nested data)

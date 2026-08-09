@@ -188,13 +188,13 @@ class User {
 }
 
 const channel = new YouTubeChannel()
-const harsh = new User('Harsh')
+const Mohammad Abdul = new User('Mohammad Abdul')
 const amit = new User('Amit')
 
-channel.subscribe(harsh)
+channel.subscribe(Mohammad Abdul)
 channel.subscribe(amit)
 channel.notify('New video is live!')
-// Harsh: New video is live!
+// Mohammad Abdul: New video is live!
 // Amit: New video is live!
 ```
 

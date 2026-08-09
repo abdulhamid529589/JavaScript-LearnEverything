@@ -385,7 +385,7 @@ const toast = createToaster({
 
 // Use it anywhere
 toast('Download Done!')
-toast('Harsh accepted your request')
+toast('Mohammad Abdul accepted your request')
 ```
 
 **Why closures matter here:** The `config` is set once, and every toast created by that toaster automatically inherits those settings without passing them again.
@@ -436,11 +436,11 @@ A **method** is a function defined inside an object.
 
 ```js
 const obj = {
-  name: 'Harsh',
+  name: 'Mohammad Abdul',
   age: 26,
   sayName: function () {
     // ES5 method
-    console.log(this) // → { name: "Harsh", age: 26, sayName: f }
+    console.log(this) // → { name: "Mohammad Abdul", age: 26, sayName: f }
     console.log(this.age) // → 26
   },
 }
@@ -454,7 +454,7 @@ obj.sayName()
 
 ```js
 const obj = {
-  name: 'Harsh',
+  name: 'Mohammad Abdul',
   sayName: () => {
     // ❌ Arrow function as method
     console.log(this) // → window (NOT the object!)
@@ -507,7 +507,7 @@ Arrow functions always take `this` from their **lexical parent** (where they are
 
 ```js
 const obj = {
-  name: 'Harsh',
+  name: 'Mohammad Abdul',
   sayName: function () {
     // this → obj ✅
 
@@ -524,7 +524,7 @@ vs.
 
 ```js
 const obj = {
-  name: 'Harsh',
+  name: 'Mohammad Abdul',
   sayName: function () {
     // this → obj ✅
 
@@ -550,10 +550,10 @@ You can **manually set** the value of `this` when calling a function using `call
 Calls the function immediately with a specified `this` value and arguments passed separately.
 
 ```js
-const obj = { name: 'Harsh', age: 26 }
+const obj = { name: 'Mohammad Abdul', age: 26 }
 
 function abcd(a, b, c) {
-  console.log(this.name) // "Harsh"
+  console.log(this.name) // "Mohammad Abdul"
   console.log(a, b, c) // 1, 2, 3
 }
 
@@ -818,7 +818,7 @@ class Admin extends User {
   }
 }
 
-const u1 = new User('Harsh', 'Bhopal', 'harsh123', 'harsh@hey.com')
+const u1 = new User('Mohammad Abdul', 'Bhopal', 'Mohammad Abdul123', 'Mohammad Abdul@hey.com')
 const a1 = new Admin('Admin', 'Hidden', 'admin001', 'admin@hey.com')
 
 u1.write('Hello!') // ✅
@@ -927,7 +927,7 @@ function fetchProfile(userName, callback) {
   }, 2000)
 }
 
-fetchProfile('harsh', function (data) {
+fetchProfile('Mohammad Abdul', function (data) {
   console.log(data) // Called when data arrives
 })
 ```
@@ -935,7 +935,7 @@ fetchProfile('harsh', function (data) {
 **Callback Hell** occurs when you nest multiple async operations inside each other:
 
 ```js
-fetchProfile('harsh', function (data) {
+fetchProfile('Mohammad Abdul', function (data) {
   fetchAllPosts(data._id, function (posts) {
     fetchSavedPosts(data._id, function (savedPosts) {
       fetchStories(data._id, function (stories) {

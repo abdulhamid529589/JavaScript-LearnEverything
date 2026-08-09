@@ -102,7 +102,7 @@ console.log('Hello World') // string output
 console.log(42) // number output
 console.log(true) // boolean output
 console.log([1, 2, 3]) // array output
-console.log({ name: 'Harsh' }) // object output
+console.log({ name: 'Mohammad Abdul' }) // object output
 console.log(typeof 'hello') // check type: "string"
 
 // Other console methods
@@ -157,7 +157,7 @@ let userAge = 26
 let totalPrice = 1299.99
 let isLoggedIn = true
 let cartItems = ['shirt', 'jeans']
-let currentUser = { name: 'Harsh', role: 'admin' }
+let currentUser = { name: 'Mohammad Abdul', role: 'admin' }
 
 // ❌ Bad identifiers — vague, meaningless
 let x = 26 // what is x?
@@ -174,7 +174,7 @@ let b = true // what is b?
 ```js
 // ═══ RULES (enforced — break = SyntaxError) ════════════════
 // ✅ Can start with: letter, _, $
-let name = 'Harsh' // letter ✅
+let name = 'Mohammad Abdul' // letter ✅
 let _private = 'data' // underscore ✅
 let $element = '#div' // dollar sign ✅
 
@@ -199,7 +199,7 @@ let SCORE = 3
 
 // ═══ CONVENTIONS (not enforced — break = bad readability) ════
 // camelCase — variables and functions
-let firstName = 'Harsh'
+let firstName = 'Mohammad Abdul'
 let calculateArea = function () {}
 let isUserAdmin = true
 

@@ -50,9 +50,9 @@ if (true) {
 console.log(leaked) // "I escaped the if block!" — should be an error
 
 // FLAW 2: Can be RE-DECLARED silently — dangerous data overwrite
-var username = 'Harsh'
-var username = 'Sharma' // no error — silently overwrote your data!
-console.log(username) // "Sharma"
+var username = 'Mohammad Abdul'
+var username = 'Hamid' // no error — silently overwrote your data!
+console.log(username) // "Hamid"
 
 // FLAW 3: Attaches to global window object — pollutes global namespace
 var globalPolluter = "I'm on window"
@@ -112,7 +112,7 @@ const TAX_RATE = 18
 // PI = 3; // ❌ TypeError: Assignment to constant variable
 
 // ✅ Objects with const — reference is fixed, CONTENTS can change
-const user = { name: 'Harsh', age: 26 }
+const user = { name: 'Mohammad Abdul', age: 26 }
 user.age = 27 // ✅ modifying property — ALLOWED
 user.city = 'Bhopal' // ✅ adding new property — ALLOWED
 // user = {};             // ❌ TypeError — cannot reassign the variable itself
@@ -159,7 +159,7 @@ let l // declared → hoisted → placed in TDZ (inaccessible until init line)
 // ✅ Use const — value should never change
 const PI = 3.14159
 const API_KEY = 'sk-abc123'
-const user = { name: 'Harsh' } // const for objects too
+const user = { name: 'Mohammad Abdul' } // const for objects too
 const items = [1, 2, 3] // const for arrays too
 
 // ✅ Use let — value will change over time

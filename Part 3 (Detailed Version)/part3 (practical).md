@@ -401,7 +401,7 @@ const toaster = createToaster({
 
 // Use it anywhere
 toaster('Download Done!')
-toaster('Harsh accepted your request')
+toaster('Mohammad Abdul accepted your request')
 ```
 
 ---
@@ -444,11 +444,11 @@ abcd()
 
 ```js
 const obj = {
-  name: 'Harsh',
+  name: 'Mohammad Abdul',
   sayName: function () {
     // ES5 function — this = obj
-    console.log(this) // { name: 'Harsh', sayName: f }
-    console.log(this.name) // "Harsh"
+    console.log(this) // { name: 'Mohammad Abdul', sayName: f }
+    console.log(this.name) // "Mohammad Abdul"
   },
 }
 
@@ -459,7 +459,7 @@ obj.sayName()
 
 ```js
 const obj = {
-  name: 'Harsh',
+  name: 'Mohammad Abdul',
   sayName: () => {
     // ❌ Arrow function — this = window
     console.log(this) // Window object
@@ -473,24 +473,24 @@ Arrow functions inherit `this` from their **parent scope**.
 
 ```js
 const obj = {
-  name: 'Harsh',
+  name: 'Mohammad Abdul',
   sayName: function () {
     // this = obj
     const inner = () => {
-      console.log(this.name) // ✅ "Harsh" — arrow inherits from sayName
+      console.log(this.name) // ✅ "Mohammad Abdul" — arrow inherits from sayName
     }
     inner()
   },
 }
 
-obj.sayName() // "Harsh"
+obj.sayName() // "Mohammad Abdul"
 ```
 
 ### ES5 Function Inside ES5 Method
 
 ```js
 const obj = {
-  name: 'Harsh',
+  name: 'Mohammad Abdul',
   sayName: function () {
     // this = obj
     function inner() {
@@ -536,7 +536,7 @@ Sometimes a function has `this = window`, but you want `this` to point to your o
 Calls the function **immediately** and sets `this` to whatever you pass.
 
 ```js
-const obj = { name: 'Harsh', age: 26 }
+const obj = { name: 'Mohammad Abdul', age: 26 }
 
 function abcd(a, b, c) {
   console.log(this.name) // uses obj as this
@@ -544,7 +544,7 @@ function abcd(a, b, c) {
 }
 
 abcd.call(obj, 1, 2, 3)
-// Output: "Harsh"  1 2 3
+// Output: "Mohammad Abdul"  1 2 3
 ```
 
 ### `apply()`
@@ -553,7 +553,7 @@ Same as `call`, but extra arguments are passed as an **array**.
 
 ```js
 abcd.apply(obj, [1, 2, 3])
-// Output: "Harsh"  1 2 3
+// Output: "Mohammad Abdul"  1 2 3
 ```
 
 |           | `call`          | `apply`     |
@@ -570,7 +570,7 @@ const boundFn = abcd.bind(obj, 1, 2, 3)
 // abcd is NOT called yet
 
 boundFn() // NOW it runs
-// Output: "Harsh"  1 2 3
+// Output: "Mohammad Abdul"  1 2 3
 ```
 
 ### Real-World `bind` Use Case
@@ -818,12 +818,12 @@ class Admin extends User {
   }
 }
 
-const u1 = new User('Harsh', 'Bhopal', 'harsh123', 'h@x.com', 'user')
-const u2 = new User('Harshita', 'Delhi', 'harshi', 'hi@x.com', 'user')
+const u1 = new User('Mohammad Abdul', 'Bhopal', 'Mohammad Abdul123', 'h@x.com', 'user')
+const u2 = new User('Mohammad Abdulita', 'Delhi', 'Mohammad Abduli', 'hi@x.com', 'user')
 const a1 = new Admin('Admin', 'Secret', 'admin1', 'admin@x.com')
 
-u1.write('Hello!') // "Harsh: Hello!"
-u2.write('Good morning!') // "Harshita: Good morning!"
+u1.write('Hello!') // "Mohammad Abdul: Hello!"
+u2.write('Good morning!') // "Mohammad Abdulita: Good morning!"
 a1.write('Admin message') // "Admin: Admin message"
 a1.removeAll() // removes all h1s
 
@@ -893,12 +893,12 @@ A **callback** is a function passed as an argument to another function. The rece
 ```js
 function fetchUser(username, callback) {
   setTimeout(() => {
-    const user = { username, age: 26, email: 'harsh@x.com' }
+    const user = { username, age: 26, email: 'Mohammad Abdul@x.com' }
     callback(user) // calling the callback when data is ready
   }, 2000)
 }
 
-fetchUser('harsh', function (data) {
+fetchUser('Mohammad Abdul', function (data) {
   console.log(data) // called after 2 seconds
 })
 ```
@@ -908,7 +908,7 @@ fetchUser('harsh', function (data) {
 When you need multiple sequential async operations, callbacks nest deeply — making code unreadable and hard to maintain.
 
 ```js
-fetchProfile('harsh', function (data) {
+fetchProfile('Mohammad Abdul', function (data) {
   // Got profile
 
   fetchAllPosts(data._id, function (posts) {
@@ -994,7 +994,7 @@ function fetchAllPosts(userId) {
 }
 
 // Clean chaining — no nesting!
-fetchProfile('harsh')
+fetchProfile('Mohammad Abdul')
   .then((data) => {
     console.log('Profile:', data)
     return fetchAllPosts(data._id) // return next promise
@@ -1041,7 +1041,7 @@ myFunction() // must call the async function!
 ```js
 async function loadData() {
   try {
-    const profile = await fetchProfile('harsh')
+    const profile = await fetchProfile('Mohammad Abdul')
     console.log('Profile:', profile)
 
     const posts = await fetchAllPosts(profile._id)
@@ -1103,9 +1103,9 @@ Example: `https://randomuser.me/api/?results=3`
 
 ```json
 {
-  "name": "Harsh",
+  "name": "Mohammad Abdul",
   "age": 26,
-  "email": "harsh@example.com"
+  "email": "Mohammad Abdul@example.com"
 }
 ```
 
@@ -2234,7 +2234,7 @@ class EventEmitter {
 const emitter = new EventEmitter()
 emitter.on('login', (user) => console.log(`${user.name} logged in`))
 emitter.once('firstVisit', () => console.log('Welcome, first-time visitor!'))
-emitter.emit('login', { name: 'Harsh' })
+emitter.emit('login', { name: 'Mohammad Abdul' })
 ```
 
 ### Factory Pattern
@@ -2255,7 +2255,7 @@ class UserFactory {
   }
 }
 
-const admin = UserFactory.create('admin', { name: 'Harsh', email: 'h@x.com' })
+const admin = UserFactory.create('admin', { name: 'Mohammad Abdul', email: 'h@x.com' })
 const guest = UserFactory.create('guest', { name: 'Anonymous' })
 ```
 
@@ -2846,11 +2846,11 @@ jest.mock('node-fetch') // mock fetch
 test('fetchUser returns user data', async () => {
   global.fetch = jest.fn().mockResolvedValue({
     ok: true,
-    json: () => Promise.resolve({ id: 1, name: 'Harsh' }),
+    json: () => Promise.resolve({ id: 1, name: 'Mohammad Abdul' }),
   })
 
   const user = await fetchUser(1)
-  expect(user.name).toBe('Harsh')
+  expect(user.name).toBe('Mohammad Abdul')
   expect(fetch).toHaveBeenCalledWith('/api/users/1')
 })
 
@@ -3017,7 +3017,7 @@ function getFullName(user: User): string {
   return `${user.firstName} ${user.lastName}`
 }
 
-getFullName({ firstName: 'Harsh' }) // ❌ Compile error: lastName missing
+getFullName({ firstName: 'Mohammad Abdul' }) // ❌ Compile error: lastName missing
 getFullName(null) // ❌ Compile error: null not assignable to User
 ```
 
@@ -3366,7 +3366,7 @@ const validateUsername = validate(3, 20)
 const validatePassword = validate(8, 64)
 const validateBio = validate(0, 160)
 
-validateUsername('harsh') // true
+validateUsername('Mohammad Abdul') // true
 validatePassword('short') // false
 ```
 
@@ -3392,8 +3392,8 @@ const truncate = (str) => str.slice(0, 20)
 
 const createUsername = pipe(sanitize, removeSpaces, addPrefix, truncate)
 
-console.log(createUsername('  Harsh Sharma  '))
-// "user_harsh_sharma"
+console.log(createUsername('  Mohammad Abdul Hamid  '))
+// "user_Mohammad Abdul_Hamid"
 ```
 
 ---
@@ -3906,7 +3906,7 @@ const api = new SecureHttpClient({ baseURL: 'https://api.example.com' })
 
 try {
   const users = await api.get('/users', { page: 1, limit: 10 })
-  const newUser = await api.post('/users', { name: 'Harsh', email: 'h@x.com' })
+  const newUser = await api.post('/users', { name: 'Mohammad Abdul', email: 'h@x.com' })
 } catch (err) {
   if (err.status === 401) redirectToLogin()
   if (err.status === 429) showRateLimitMessage()
@@ -4291,7 +4291,7 @@ describe('UserService + EmailService integration', () => {
 
   beforeEach(() => {
     mockDb = {
-      save: jest.fn().mockResolvedValue({ id: 1, name: 'Harsh' }),
+      save: jest.fn().mockResolvedValue({ id: 1, name: 'Mohammad Abdul' }),
       findByEmail: jest.fn().mockResolvedValue(null),
     }
     mockEmailService = {
@@ -4301,12 +4301,12 @@ describe('UserService + EmailService integration', () => {
   })
 
   test('register saves user and sends welcome email', async () => {
-    const userData = { name: 'Harsh', email: 'h@x.com', password: 'Test@1234' }
+    const userData = { name: 'Mohammad Abdul', email: 'h@x.com', password: 'Test@1234' }
 
     const user = await userService.register(userData)
 
     expect(mockDb.save).toHaveBeenCalledWith(
-      expect.objectContaining({ name: 'Harsh', email: 'h@x.com' }),
+      expect.objectContaining({ name: 'Mohammad Abdul', email: 'h@x.com' }),
     )
     expect(mockEmailService.sendWelcome).toHaveBeenCalledWith(
       expect.objectContaining({ email: 'h@x.com' }),
@@ -4318,7 +4318,7 @@ describe('UserService + EmailService integration', () => {
     mockDb.findByEmail.mockResolvedValue({ id: 1, email: 'h@x.com' })
 
     await expect(
-      userService.register({ name: 'Harsh', email: 'h@x.com', password: 'Test@1234' }),
+      userService.register({ name: 'Mohammad Abdul', email: 'h@x.com', password: 'Test@1234' }),
     ).rejects.toThrow('Email already registered')
 
     expect(mockDb.save).not.toHaveBeenCalled()

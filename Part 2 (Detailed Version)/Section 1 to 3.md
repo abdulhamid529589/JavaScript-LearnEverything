@@ -442,7 +442,7 @@ const h1 = document.querySelector('h1')
 link.href = 'https://google.com'
 img.src = 'https://example.com/new.jpg'
 img.alt = 'New Image'
-input.value = 'Harsh' // Sets text in input box
+input.value = 'Mohammad Abdul' // Sets text in input box
 input.placeholder = 'Type here...'
 
 // Boolean attributes

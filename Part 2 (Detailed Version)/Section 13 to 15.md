@@ -812,11 +812,11 @@ document.querySelector('#clearBtn').addEventListener('click', function () {
 
 ```js
 const users = [
-  { name: 'Harsh', city: 'Bhopal' },
+  { name: 'Mohammad Abdul', city: 'Bhopal' },
   { name: 'Akash', city: 'Delhi' },
   { name: 'Anita', city: 'Pune' },
   { name: 'Sumit', city: 'Mumbai' },
-  { name: 'Harshita', city: 'Indore' },
+  { name: 'Mohammad Abdulita', city: 'Indore' },
   { name: 'Priya', city: 'Kolkata' },
 ]
 

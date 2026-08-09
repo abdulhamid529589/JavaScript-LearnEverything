@@ -1,7 +1,7 @@
 # JavaScript — Become a Developer | Part 2
 
 **Course:** Sheriyan's Coding School — JavaScript Become Developer Series
-**Instructor:** Harshvandana Sharma
+**Instructor:** Mohammad Abdulvandana Hamid
 **Part:** 2 of 4
 
 ---
@@ -530,7 +530,7 @@ const h1 = document.querySelector('h1')
 link.href = 'https://google.com'
 img.src = 'https://example.com/new.jpg'
 img.alt = 'New Image'
-input.value = 'Harsh' // Sets text in input box
+input.value = 'Mohammad Abdul' // Sets text in input box
 input.placeholder = 'Type here...'
 
 // Boolean attributes
@@ -2240,7 +2240,7 @@ document.querySelector('#loadSession').addEventListener('click', function () {
 const cookieOutput = document.querySelector('#cookieOutput')
 
 document.querySelector('#setCookie').addEventListener('click', function () {
-  document.cookie = 'username=harsh'
+  document.cookie = 'username=Mohammad Abdul'
   document.cookie = 'theme=dark; expires=Fri, 31 Dec 2025 23:59:59 GMT'
 
   const sevenDays = new Date(Date.now() + 7 * 24 * 60 * 60 * 1000).toUTCString()
@@ -2252,7 +2252,7 @@ document.querySelector('#setCookie').addEventListener('click', function () {
 document.querySelector('#readCookie').addEventListener('click', function () {
   // Returns all cookies as one semicolon-separated string
   cookieOutput.textContent = '🍪 ' + document.cookie
-  // e.g.: "username=harsh; theme=dark; session=abc123"
+  // e.g.: "username=Mohammad Abdul; theme=dark; session=abc123"
 })
 
 document.querySelector('#deleteCookie').addEventListener('click', function () {
@@ -3099,11 +3099,11 @@ document.querySelector('#clearBtn').addEventListener('click', function () {
 
 ```js
 const users = [
-  { name: 'Harsh', city: 'Bhopal' },
+  { name: 'Mohammad Abdul', city: 'Bhopal' },
   { name: 'Akash', city: 'Delhi' },
   { name: 'Anita', city: 'Pune' },
   { name: 'Sumit', city: 'Mumbai' },
-  { name: 'Harshita', city: 'Indore' },
+  { name: 'Mohammad Abdulita', city: 'Indore' },
   { name: 'Priya', city: 'Kolkata' },
 ]
 

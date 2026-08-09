@@ -169,7 +169,7 @@ Fast. Changes/reads all text, including hidden elements.
 
 ```js
 const h1 = document.querySelector('h1')
-h1.textContent = 'Hello, Harsh!'
+h1.textContent = 'Hello, Mohammad Abdul!'
 ```
 
 #### `innerText`
@@ -911,13 +911,13 @@ const intv = setInterval(
 
 ```js
 // Save (create or update)
-localStorage.setItem('name', 'Harsh')
+localStorage.setItem('name', 'Mohammad Abdul')
 
 // Read
-const val = localStorage.getItem('name') // "Harsh"
+const val = localStorage.getItem('name') // "Mohammad Abdul"
 
 // Update (same as setItem — overwrites if key exists)
-localStorage.setItem('name', 'Harshita')
+localStorage.setItem('name', 'Mohammad Abdulita')
 
 // Delete one key
 localStorage.removeItem('name')
@@ -953,13 +953,13 @@ Smaller storage (≈4KB vs 5MB for localStorage). Data sent to server automatica
 
 ```js
 // Set a cookie
-document.cookie = 'email=harsh@test.com'
+document.cookie = 'email=Mohammad Abdul@test.com'
 
 // Set another cookie (additive — does NOT overwrite all cookies)
 document.cookie = 'age=26'
 
 // Read all cookies
-console.log(document.cookie) // "email=harsh@test.com; age=26"
+console.log(document.cookie) // "email=Mohammad Abdul@test.com; age=26"
 ```
 
 > Use the **EditThisCookie** browser extension to visually inspect/manage cookies.
@@ -1513,4 +1513,4 @@ function addToLocalStorage(newItem) {
 
 _End of Notes — JavaScript: Become a Developer (Part 2 of 4)_
 
-_Course by: Harsh Vandana Sharma | Sheryians Coding School_
+_Course by: Mohammad Abdul Vandana Hamid | Sheryians Coding School_

@@ -676,7 +676,7 @@ document.querySelector('#loadSession').addEventListener('click', function () {
 const cookieOutput = document.querySelector('#cookieOutput')
 
 document.querySelector('#setCookie').addEventListener('click', function () {
-  document.cookie = 'username=harsh'
+  document.cookie = 'username=Mohammad Abdul'
   document.cookie = 'theme=dark; expires=Fri, 31 Dec 2025 23:59:59 GMT'
 
   const sevenDays = new Date(Date.now() + 7 * 24 * 60 * 60 * 1000).toUTCString()
@@ -688,7 +688,7 @@ document.querySelector('#setCookie').addEventListener('click', function () {
 document.querySelector('#readCookie').addEventListener('click', function () {
   // Returns all cookies as one semicolon-separated string
   cookieOutput.textContent = '🍪 ' + document.cookie
-  // e.g.: "username=harsh; theme=dark; session=abc123"
+  // e.g.: "username=Mohammad Abdul; theme=dark; session=abc123"
 })
 
 document.querySelector('#deleteCookie').addEventListener('click', function () {
