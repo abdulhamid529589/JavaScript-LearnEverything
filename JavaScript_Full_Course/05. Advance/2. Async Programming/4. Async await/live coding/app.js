@@ -1,23 +1,41 @@
+/*
+Concept Note:
+This example demonstrates the async/await pattern in a minimal and practical way.
+It shows how a function can wait for a promise to resolve before continuing with the next instruction.
+
+What this code teaches:
+- How to create an async function.
+- How await pauses execution inside an async function.
+- How to handle errors with try/catch.
+
+Interview Q&A:
+Q: What is the purpose of await?
+A: It pauses the async function until the promise resolves or rejects.
+
+Q: Is async/await only for promises?
+A: It is most commonly used with promises, but it works with any promise-based code.
+*/
+
 // -------------------------
 function fetchDataFromServer() {
   return new Promise((resolve) => {
     setTimeout(() => {
-      resolve("User data retrieved from the server.");
-    }, 2000);
-  });
+      resolve('User data retrieved from the server.')
+    }, 2000)
+  })
 }
 
 async function getUserData() {
   try {
-    const data = await fetchDataFromServer();
-    console.log(data);
-    console.log("Remaining tasks can be executed here.");
+    const data = await fetchDataFromServer()
+    console.log(data)
+    console.log('Remaining tasks can be executed here.')
   } catch (error) {
-    console.error("Error:", error);
+    console.error('Error:', error)
   }
 }
 
-getUserData();
+getUserData()
 
 // -------------------------
 // Refactoring our previous example to use (Async/Await)

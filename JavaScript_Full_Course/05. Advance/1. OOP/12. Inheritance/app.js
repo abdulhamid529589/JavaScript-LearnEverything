@@ -1,3 +1,21 @@
+/*
+Concept Note:
+This file compares the traditional ES5 inheritance pattern with the modern class-based approach.
+It shows how subclasses can reuse functionality from a parent class while adding their own specialized behavior.
+
+What this code teaches:
+- How inheritance builds relationships between classes.
+- Why a subclass can override a parent method.
+- How the super keyword helps initialize inherited properties.
+
+Interview Q&A:
+Q: What is inheritance?
+A: Inheritance allows a class to reuse the properties and methods of another class.
+
+Q: What does super(name) do in the Dog class?
+A: It calls the parent class constructor so the name property is initialized correctly.
+*/
+
 // -------------- ES5 Code
 // // Superclass constructor
 // function Animal(name) {
@@ -35,35 +53,35 @@
 // Superclass
 class Animal {
   constructor(name) {
-    this.name = name;
+    this.name = name
   }
 
   // Method shared among all Animal instances
   makeSound() {
-    return "Unknown sound";
+    return 'Unknown sound'
   }
 }
 
 // Subclass inheriting from Animal
 class Dog extends Animal {
   constructor(name) {
-    super(name); // Call the superclass constructor
+    super(name) // Call the superclass constructor
   }
 
   // Method specific to Dog
   makeSound() {
-    return "Woof!";
+    return 'Woof!'
   }
 }
 
 // Creating instances of the classes
-const genericAnimal = new Animal("Generic Animal");
-console.log(genericAnimal.name); // Output: Generic Animal
-console.log(genericAnimal.makeSound()); // Output: Unknown sound
+const genericAnimal = new Animal('Generic Animal')
+console.log(genericAnimal.name) // Output: Generic Animal
+console.log(genericAnimal.makeSound()) // Output: Unknown sound
 
-const dog = new Dog("Buddy");
-console.log(dog.name); // Output: Buddy
-console.log(dog.makeSound()); // Output: Woof!
+const dog = new Dog('Buddy')
+console.log(dog.name) // Output: Buddy
+console.log(dog.makeSound()) // Output: Woof!
 
 // ---------------- Define
 // Animal defined using a constructor function. The Animal prototype has a makeSound() method that is shared among all instances of Animal.

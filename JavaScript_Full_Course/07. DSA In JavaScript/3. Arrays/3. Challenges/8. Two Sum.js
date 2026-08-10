@@ -1,3 +1,31 @@
+/**
+ * Interview answer guide:
+ * - Say: "I would first understand the input and output clearly, then choose the simplest approach that solves it."
+ * - Add: "I would explain the time complexity and mention any edge cases such as empty input or duplicates."
+ * - If asked for confidence, mention: "I would also discuss how this approach can be improved if needed."
+ */
+
+/**
+ * Two Sum challenge.
+ *
+ * This classic problem asks whether two numbers in an array add up to a target
+ * value. It is important because it teaches efficient lookup strategies and is a
+ * common interview problem for hash-based solutions.
+ *
+ * Learning goals:
+ * - search for a pair that satisfies a condition
+ * - reason about time optimization
+ * - learn how extra data structures can simplify a problem
+ */
+
+/**
+ * Interview notes:
+ * - Explain the problem in one sentence before describing the solution.
+ * - Mention the time complexity and why it is efficient or inefficient.
+ * - Be prepared to discuss edge cases like empty input or duplicate values.
+ */
+
+
 // ⚠️ This is not better solution, we'll make it better in the upcoming videos!
 
 function twoSum(nums, target) {

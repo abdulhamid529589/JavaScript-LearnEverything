@@ -1,3 +1,31 @@
+/**
+ * Interview answer guide:
+ * - Say: "A linked list is made of nodes where each node points to the next one, so traversal depends on following pointers."
+ * - Add: "Unlike arrays, linked lists are better for insertion and deletion in the middle, but slower for random access."
+ * - If asked about edge cases, mention: "I would carefully handle the head, tail, and single-node cases."
+ */
+
+/**
+ * Singly linked list implementation.
+ *
+ * A linked list is a linear data structure where each node points to the next
+ * node. Unlike arrays, linked lists do not use contiguous memory, which makes
+ * insertion and deletion easier in some situations but access slower.
+ *
+ * Learning goals:
+ * - understand node-based structure
+ * - practice pointer-based relationships
+ * - see how insertion and traversal work in a linked list
+ */
+
+/**
+ * Interview notes:
+ * - Explain how nodes connect and why pointers matter in this structure.
+ * - Compare linked lists with arrays when discussing access and insertion costs.
+ * - Mention edge cases such as inserting at the beginning or removing the only node.
+ */
+
+
 class Node {
   constructor(value) {
     this.head = value;

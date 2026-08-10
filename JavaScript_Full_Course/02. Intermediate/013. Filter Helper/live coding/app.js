@@ -1,3 +1,24 @@
+/*
+Lesson: Filter Helper
+Context: Live Coding
+File: 013. Filter Helper/live coding/app.js
+
+Purpose:
+demonstrates how to select elements from an array based on a condition using filter.
+
+What this code is teaching:
+- It shows the core syntax and behavior of this JavaScript feature.
+- It explains how the code flows step by step and why each operation matters.
+- It helps you understand the concept clearly for both coding and interviews.
+
+Interview-style Q&A:
+Q: What is this concept used for in real-world JavaScript?
+A: It helps developers write cleaner, more maintainable code by simplifying common tasks such as formatting strings, handling data, or applying logic to collections.
+
+Q: Why is this topic important for a junior developer to learn?
+A: It is a core language feature that appears in everyday web development work, especially when building UI logic, data processing, and reusable functions.
+*/
+
 // The filter() method is a built-in array method in JavaScript that allows you to create a new array containing elements that pass a certain condition. It provides a clean and concise way to filter out elements from an array based on a specified criteria.
 
 const songs = [

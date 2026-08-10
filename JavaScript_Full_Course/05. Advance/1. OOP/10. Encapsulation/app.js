@@ -1,31 +1,49 @@
+/*
+Concept Note:
+Encapsulation means hiding internal state and exposing only a safe interface.
+In this file, the Counter object protects its internal count variable and allows changes only through controlled methods.
+
+What this code teaches:
+- How private variables are created with closures.
+- Why methods can safely modify hidden state.
+- How encapsulation improves reliability and maintainability.
+
+Interview Q&A:
+Q: What is encapsulation?
+A: Encapsulation is the practice of bundling data and methods together while restricting direct access to the internal state.
+
+Q: Why is the count variable not accessible directly outside the object?
+A: Because it is declared inside the constructor and only available through the closure-backed methods.
+*/
+
 // In JavaScript, we can achieve encapsulation by using closures to create private members.
 
 function Counter() {
-  let count = 0; // Private variable
+  let count = 0 // Private variable
 
   // Public methods that can access and modify the private variable
   this.increment = function () {
-    count++;
-  };
+    count++
+  }
 
   this.decrement = function () {
-    count--;
-  };
+    count--
+  }
 
   this.getCount = function () {
-    return count;
-  };
+    return count
+  }
 }
 
-const counter = new Counter();
-console.log(counter.getCount()); // Output: 0
+const counter = new Counter()
+console.log(counter.getCount()) // Output: 0
 
-counter.increment();
-counter.increment();
-console.log(counter.getCount()); // Output: 2
+counter.increment()
+counter.increment()
+console.log(counter.getCount()) // Output: 2
 
-counter.decrement();
-console.log(counter.getCount()); // Output: 1
+counter.decrement()
+console.log(counter.getCount()) // Output: 1
 
 // The private variable 'count' cannot be accessed directly outside the object
 // console.log(counter.count); // Error: count is not defined

@@ -1,3 +1,31 @@
+/**
+ * Interview answer guide:
+ * - Say: "A linked list is made of nodes where each node points to the next one, so traversal depends on following pointers."
+ * - Add: "Unlike arrays, linked lists are better for insertion and deletion in the middle, but slower for random access."
+ * - If asked about edge cases, mention: "I would carefully handle the head, tail, and single-node cases."
+ */
+
+/**
+ * Reverse linked list challenge.
+ *
+ * Reversing a linked list is a classic exercise because it teaches how to change
+ * the direction of pointers carefully. It is a good example of how linked-list
+ * problems require attention to node relationships rather than index-based access.
+ *
+ * Learning goals:
+ * - reason about pointer changes
+ * - preserve the list structure while reversing it
+ * - understand why linked-list operations need careful handling
+ */
+
+/**
+ * Interview notes:
+ * - Explain how nodes connect and why pointers matter in this structure.
+ * - Compare linked lists with arrays when discussing access and insertion costs.
+ * - Mention edge cases such as inserting at the beginning or removing the only node.
+ */
+
+
 class Node {
   constructor(value) {
     this.head = value;

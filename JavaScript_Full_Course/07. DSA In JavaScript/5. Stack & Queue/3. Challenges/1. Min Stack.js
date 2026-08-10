@@ -1,3 +1,31 @@
+/**
+ * Interview answer guide:
+ * - Say: "A stack follows LIFO, so the last inserted item is removed first."
+ * - Add: "A queue follows FIFO, so the first inserted item is removed first."
+ * - If asked about usage, mention: "These structures are useful for order-based problems like parsing and processing tasks."
+ */
+
+/**
+ * Min Stack challenge.
+ *
+ * A min stack keeps track of the smallest value currently in the stack while
+ * still supporting standard push and pop operations. This is a useful exercise
+ * in maintaining additional state without sacrificing the core stack behavior.
+ *
+ * Learning goals:
+ * - track extra information while preserving stack rules
+ * - understand the importance of efficient state updates
+ * - design a structure that supports both normal and special operations
+ */
+
+/**
+ * Interview notes:
+ * - State whether the structure follows LIFO or FIFO behavior.
+ * - Explain the main operations clearly: push, pop, enqueue, dequeue.
+ * - Mention why the structure is useful for order-based problems and parsing.
+ */
+
+
 class Node {
   constructor(value) {
     this.value = value;

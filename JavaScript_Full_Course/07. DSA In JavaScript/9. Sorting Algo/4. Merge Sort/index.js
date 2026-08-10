@@ -1,3 +1,31 @@
+/**
+ * Interview answer guide:
+ * - Say: "I would explain the core sorting idea first, then discuss its complexity and stability."
+ * - Add: "I would also mention where this approach works well and where it becomes inefficient."
+ * - If asked about comparison, mention: "Simpler sorts are easier to explain, while divide-and-conquer sorts scale better."
+ */
+
+/**
+ * Merge sort implementation.
+ *
+ * Merge sort divides the problem into smaller halves, sorts each half, and then
+ * merges them back together. This divide-and-conquer strategy is much more
+ * efficient than the simpler quadratic sorts for large datasets.
+ *
+ * Learning goals:
+ * - understand divide-and-conquer thinking
+ * - see how recursion can support efficient sorting
+ * - compare merge sort with simpler sorting methods
+ */
+
+/**
+ * Interview notes:
+ * - Explain the sorting strategy in simple terms before discussing complexity.
+ * - Compare the method with other sorting algorithms when possible.
+ * - Mention whether the approach is stable and how it behaves on nearly sorted data.
+ */
+
+
 function mergeSort(arr) {
   if (arr.length <= 1) return arr;
 

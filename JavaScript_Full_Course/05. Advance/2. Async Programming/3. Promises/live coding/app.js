@@ -1,3 +1,21 @@
+/*
+Concept Note:
+This file introduces promises as a way to handle asynchronous work more clearly and predictably.
+A promise allows code to wait for a result without blocking execution and gives a structured way to handle both success and error states.
+
+What this code teaches:
+- How to create a Promise.
+- How resolve and reject control promise state.
+- How then() and catch() are used for flow control.
+
+Interview Q&A:
+Q: What does a Promise return?
+A: It returns an object that can later resolve to a value or reject with an error.
+
+Q: When do you use catch()?
+A: You use catch() to handle any errors that happen in the promise chain.
+*/
+
 // function checkNumber(number) {
 //   return new Promise((resolve, reject) => {
 //     if (number % 2 === 0) {

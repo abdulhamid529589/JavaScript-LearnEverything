@@ -1,3 +1,31 @@
+/**
+ * Interview answer guide:
+ * - Say: "This solution runs in O(n) because it processes each element once."
+ * - Add: "As the input grows, the runtime grows linearly."
+ * - If asked for comparison, mention: "O(1) is better when access is direct, while O(n) is common for scanning."
+ */
+
+/**
+ * Quadratic-time complexity.
+ *
+ * This example highlights the cost of nested loops. When one loop runs inside
+ * another, the total number of operations can grow quickly, especially for large
+ * input sizes. This pattern is commonly represented as O(n^2).
+ *
+ * Learning goals:
+ * - see why nested loops can become inefficient
+ * - compare quadratic growth with linear growth
+ * - understand why algorithm choice matters
+ */
+
+/**
+ * Interview notes:
+ * - Be ready to explain what the notation means in simple language.
+ * - Mention how runtime changes as input size grows.
+ * - Compare the approach with a slower or faster alternative when asked.
+ */
+
+
 // ------------------------------------
 // function findPairs(arr) {
 //   for (let i = 0; i < arr.length; i++) {

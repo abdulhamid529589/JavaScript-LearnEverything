@@ -1,3 +1,31 @@
+/**
+ * Interview answer guide:
+ * - Say: "A graph is a set of nodes and edges, and the problem usually depends on how those connections are traversed."
+ * - Add: "I would explain whether I am solving a traversal, connectivity, or pathfinding problem."
+ * - If asked about implementation, mention: "Visited tracking is important to avoid loops and repeated work."
+ */
+
+/**
+ * Graph data structure.
+ *
+ * A graph models relationships between nodes through edges. Graphs are used for
+ * maps, social networks, networks, and many pathfinding problems, which makes
+ * them one of the most important abstract data structures.
+ *
+ * Learning goals:
+ * - understand nodes and connections
+ * - see how relationships can be represented in code
+ * - recognize why graph problems are often more complex than linear structures
+ */
+
+/**
+ * Interview notes:
+ * - Explain what the nodes and edges represent in the problem.
+ * - Mention whether the solution uses traversal, shortest path, or connectivity logic.
+ * - Be ready to talk about complexity and the difference between visited and unvisited nodes.
+ */
+
+
 class Graph {
   constructor() {
     this.adjacencyList = {};

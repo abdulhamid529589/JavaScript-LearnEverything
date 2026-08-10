@@ -1,3 +1,31 @@
+/**
+ * Interview answer guide:
+ * - Say: "I would describe the tree structure first, then explain how the algorithm visits each node."
+ * - Add: "If recursion is used, I would explain how the smaller subproblem leads to the final answer."
+ * - If asked about complexity, mention: "The runtime depends on how many nodes are visited and the branching factor."
+ */
+
+/**
+ * Tree traversal examples.
+ *
+ * Traversal means visiting every node in a tree in a defined order. Common
+ * patterns include depth-first and breadth-first traversal, and each one serves
+ * different purposes in tree-based algorithms.
+ *
+ * Learning goals:
+ * - understand different ways to visit tree nodes
+ * - compare traversal strategies
+ * - connect data structure structure to algorithmic behavior
+ */
+
+/**
+ * Interview notes:
+ * - Describe the structure clearly before talking about the algorithm.
+ * - Mention whether the solution is recursive, iterative, or uses traversal order.
+ * - Be ready to explain time complexity and the role of each child node.
+ */
+
+
 class Node {
   constructor(value) {
     this.value = value;

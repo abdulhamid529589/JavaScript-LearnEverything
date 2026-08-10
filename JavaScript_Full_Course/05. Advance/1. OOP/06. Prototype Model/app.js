@@ -1,3 +1,21 @@
+/*
+Concept Note:
+This file introduces the prototype model, which is the mechanism JavaScript uses for inheritance behind the scenes.
+Every object can inherit properties and methods from a prototype object, which is why JavaScript behaves differently from class-based languages.
+
+What this code teaches:
+- How prototypes are connected to objects.
+- How to inspect an object's prototype chain.
+- Why arrays, strings, and functions all inherit behavior from their prototypes.
+
+Interview Q&A:
+Q: What is a prototype in JavaScript?
+A: A prototype is an object that other objects can inherit properties and methods from.
+
+Q: Why is the prototype chain important?
+A: It allows objects to reuse functionality without duplicating code.
+*/
+
 // Every javascript object has a anonymous property called prototype
 // Remember functions & arrays are also a object
 // that prototype will be the parent of that object, prototype property is object by itself, which have some special properties & methods
@@ -22,16 +40,16 @@
 // console.log(str.__proto__.__proto__.__proto__);
 
 function Person(firstName, lastName, pl) {
-  this.firstName = firstName;
-  this.lastName = lastName;
-  this.pl = pl;
+  this.firstName = firstName
+  this.lastName = lastName
+  this.pl = pl
 }
 
-const huxn = new Person("HuXn", "WebDev", "JavaScript");
-console.log(huxn);
-console.log(huxn.__proto__);
-console.log(huxn.__proto__.__proto__);
-console.log(huxn.__proto__.__proto__.__proto__);
+const abdul = new Person('abdul', 'WebDev', 'JavaScript')
+console.log(abdul)
+console.log(abdul.__proto__)
+console.log(abdul.__proto__.__proto__)
+console.log(abdul.__proto__.__proto__.__proto__)
 
 // -------------------------------
 // ********* Changing the Built-in Methods

@@ -1,48 +1,66 @@
+/*
+Concept Note:
+Polymorphism means the same interface can behave differently depending on the actual object that receives it.
+In this example, the same makeSound() method behaves differently for Animal, Dog, and Cat objects.
+
+What this code teaches:
+- How method overriding enables polymorphism.
+- Why a shared function can work with different object types.
+- How runtime behavior is chosen based on the actual object instance.
+
+Interview Q&A:
+Q: What is polymorphism?
+A: It is the ability for different objects to respond to the same method in their own way.
+
+Q: Why does animalInfo() print different sounds for Dog and Cat?
+A: Because each subclass overrides the makeSound() method and JavaScript uses the correct implementation at runtime.
+*/
+
 // In JavaScript, polymorphism is typically achieved through method overriding, where a subclass provides its own implementation of a method that is already defined in the parent class.
 
 class Animal {
   constructor(name) {
-    this.name = name;
+    this.name = name
   }
 
   makeSound() {
-    return "Unknown sound";
+    return 'Unknown sound'
   }
 }
 
 class Dog extends Animal {
   constructor(name) {
-    super(name);
+    super(name)
   }
 
   makeSound() {
-    return "Woof!";
+    return 'Woof!'
   }
 }
 
 class Cat extends Animal {
   constructor(name) {
-    super(name);
+    super(name)
   }
 
   makeSound() {
-    return "Meow!";
+    return 'Meow!'
   }
 }
 
 function animalInfo(animal) {
-  console.log(`Name: ${animal.name}`);
-  console.log(`Sound: ${animal.makeSound()}`);
+  console.log(`Name: ${animal.name}`)
+  console.log(`Sound: ${animal.makeSound()}`)
 }
 
-const genericAnimal = new Animal("Generic Animal");
-animalInfo(genericAnimal);
+const genericAnimal = new Animal('Generic Animal')
+animalInfo(genericAnimal)
 
-const dog = new Dog("Buddy");
-animalInfo(dog);
+const dog = new Dog('Buddy')
+animalInfo(dog)
 
-const cat = new Cat("Whiskers");
-animalInfo(cat);
+const cat = new Cat('Whiskers')
+animalInfo(cat)
 
 // ------------------- Define
 // In this example, we have a superclass Animal with a constructor that initializes the name property and a method makeSound() that returns "Unknown sound" by default.

@@ -1,3 +1,21 @@
+/*
+Concept Note:
+This file explores constructor functions, which are templates for creating multiple objects that share similar properties and methods.
+The constructor pattern is one of the oldest object-oriented patterns in JavaScript and helps you understand how classes work under the hood.
+
+What this code teaches:
+- How constructor functions initialize object properties.
+- How the new keyword creates a fresh object instance.
+- How methods can be attached to each object instance.
+
+Interview Q&A:
+Q: What is a constructor function used for?
+A: It is used to create objects with the same structure and behavior.
+
+Q: Why is the new keyword important here?
+A: It creates a new object, sets this to that object, and makes the constructor function behave like an object blueprint.
+*/
+
 // 1. Create a person constructor which has parameters of (name, age, gender)
 // 2. Access parameter values to the call object.
 // 3. Create a method name (info), which will just print the info.
@@ -6,21 +24,21 @@
 
 // constructor function
 function Person(name, age, gender) {
-  this.name = name;
-  this.age = age;
-  this.gender = gender;
+  this.name = name
+  this.age = age
+  this.gender = gender
   this.info = function () {
-    console.log(`Name: ${this.name}, Age: ${this.age}, Gender: ${this.gender}`);
-  };
+    console.log(`Name: ${this.name}, Age: ${this.age}, Gender: ${this.gender}`)
+  }
 }
 
 // creating objects
-const person1 = new Person("John", 23, "male");
-const person2 = new Person("Sam", 25, "female");
+const person1 = new Person('John', 23, 'male')
+const person2 = new Person('Sam', 25, 'female')
 
 // accessing properties
-console.log(person1.name); // "John"
-console.log(person2.name); // "Sam"
+console.log(person1.name) // "John"
+console.log(person2.name) // "Sam"
 
 // *************** EXERCISE 2
 // In this exercise, you will create a constructor function called Car that represents a car with specific properties such as make, model, year, and color. Additionally, you will define two methods, start and stop, to simulate starting and stopping the car.
@@ -33,23 +51,23 @@ console.log(person2.name); // "Sam"
 // -> Test the methods by calling car1.start() and car2.stop(). Observe the output and make sure the messages display the correct make and model of the cars.
 
 function Car(make, model, year, color) {
-  this.make = make;
-  this.model = model;
-  this.year = year;
-  this.color = color;
+  this.make = make
+  this.model = model
+  this.year = year
+  this.color = color
 
   this.start = function () {
-    return `Starting the ${this.make} ${this.model}...`;
-  };
+    return `Starting the ${this.make} ${this.model}...`
+  }
 
   this.stop = function () {
-    return `Stopping the ${this.make} ${this.model}.`;
-  };
+    return `Stopping the ${this.make} ${this.model}.`
+  }
 }
 
 // Creating instances using the constructor function
-const car1 = new Car("Toyota", "Camry", 2020, "Silver");
-const car2 = new Car("Honda", "CR-V", 2019, "Blue");
+const car1 = new Car('Toyota', 'Camry', 2020, 'Silver')
+const car2 = new Car('Honda', 'CR-V', 2019, 'Blue')
 
-console.log(car1.start()); // Starting the Toyota Camry...
-console.log(car2.stop()); // Stopping the Honda CR-V.
+console.log(car1.start()) // Starting the Toyota Camry...
+console.log(car2.stop()) // Stopping the Honda CR-V.

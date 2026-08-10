@@ -1,3 +1,31 @@
+/**
+ * Interview answer guide:
+ * - Say: "A stack follows LIFO, so the last inserted item is removed first."
+ * - Add: "A queue follows FIFO, so the first inserted item is removed first."
+ * - If asked about usage, mention: "These structures are useful for order-based problems like parsing and processing tasks."
+ */
+
+/**
+ * Stack implementation.
+ *
+ * A stack follows the Last In, First Out rule. It is useful for reversing order,
+ * tracking execution history, and solving problems where the most recent item
+ * needs to be processed first.
+ *
+ * Learning goals:
+ * - understand LIFO behavior
+ * - practice push and pop operations
+ * - connect the abstract concept to a working implementation
+ */
+
+/**
+ * Interview notes:
+ * - State whether the structure follows LIFO or FIFO behavior.
+ * - Explain the main operations clearly: push, pop, enqueue, dequeue.
+ * - Mention why the structure is useful for order-based problems and parsing.
+ */
+
+
 class Node {
   constructor(value) {
     this.value = value;

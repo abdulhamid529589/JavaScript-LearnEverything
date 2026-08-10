@@ -1,3 +1,21 @@
+/*
+Concept Note:
+This file introduces the Fetch API for reading a text file from the server.
+It shows how JavaScript can request data asynchronously and then update the browser with the response content.
+
+What this code teaches:
+- How fetch() sends a network request.
+- How response.text() reads the response body as text.
+- How async/await simplifies handling network requests.
+
+Interview Q&A:
+Q: What does fetch() return?
+A: It returns a Promise that resolves to a Response object.
+
+Q: Why check response.ok?
+A: It helps detect unsuccessful HTTP responses before trying to read the body.
+*/
+
 // ---------------------------------------
 // const promiseObj = fetch("text.txt");
 // console.log(promiseObj);
@@ -70,17 +88,17 @@
 
 // ---------------------------------------
 // Using async/await (With Error Handling)
-const result = document.querySelector(".result");
+const result = document.querySelector('.result')
 
 async function readData() {
   try {
-    const response = await fetch("text.txt");
-    if (!response.ok) throw Error(response.statusText);
-    const data = await response.text();
-    result.textContent = data;
+    const response = await fetch('text.txt')
+    if (!response.ok) throw Error(response.statusText)
+    const data = await response.text()
+    result.textContent = data
   } catch (error) {
-    console.log(error);
+    console.log(error)
   }
 }
 
-readData();
+readData()

@@ -1,39 +1,57 @@
+/*
+Concept Note:
+This example demonstrates how developers can simulate private and protected members in JavaScript using closures.
+Because JavaScript does not have true access modifiers like some other languages, this pattern is commonly used to hide implementation details.
+
+What this code teaches:
+- How closures keep variables private inside a function.
+- Why certain values are inaccessible from outside the function.
+- How a controlled interface can expose limited access.
+
+Interview Q&A:
+Q: Why are closures useful for hiding data?
+A: Closures keep variables in a private scope that outside code cannot access directly.
+
+Q: What is the difference between public and protected members here?
+A: Public members are directly accessible, while protected members are only exposed through a controlled method.
+*/
+
 // Example using closures for private and protected members
 function MyClass(publicField, privateField, protectedField) {
   // Public field
-  this.publicField = publicField;
+  this.publicField = publicField
 
   // Private field (closure)
-  const _privateField = privateField;
+  const _privateField = privateField
 
   // Protected field (closure)
-  const _protectedField = protectedField;
+  const _protectedField = protectedField
 
   // Public method
   this.publicMethod = function () {
-    return `Public field: ${this.publicField}`;
-  };
+    return `Public field: ${this.publicField}`
+  }
 
   // Private method (closure)
   function _privateMethod() {
-    return `Private field: ${_privateField}`;
+    return `Private field: ${_privateField}`
   }
 
   // Protected method (closure)
   function _protectedMethod() {
-    return `Protected field: ${_protectedField}`;
+    return `Protected field: ${_protectedField}`
   }
 
   // Method to access protected method
   this.accessProtectedMethod = function () {
-    return _protectedMethod();
-  };
+    return _protectedMethod()
+  }
 }
 
-const myObject = new MyClass("Public data", "Private data", "Protected data");
+const myObject = new MyClass('Public data', 'Private data', 'Protected data')
 
-console.log(myObject.publicField); // Accessing public field
-console.log(myObject.publicMethod()); // Accessing public method
+console.log(myObject.publicField) // Accessing public field
+console.log(myObject.publicMethod()) // Accessing public method
 
 // These lines will cause errors since they access private and protected members directly.
 // console.log(myObject.privateField); // Error: privateField is not defined
@@ -41,4 +59,4 @@ console.log(myObject.publicMethod()); // Accessing public method
 // console.log(myObject.protectedField); // Error: protectedField is not defined
 // console.log(myObject._protectedMethod()); // Error: _protectedMethod is not a function
 
-console.log(myObject.accessProtectedMethod()); // Accessing protected method indirectly
+console.log(myObject.accessProtectedMethod()) // Accessing protected method indirectly
